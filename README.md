@@ -15,20 +15,20 @@ Aprendi a criar um repositório Git, fazer commits, usar branches, merge e .giti
 
  1. O que é um commit?
 
-É um registro de uma alteração feita no projeto.
+É quando salvamos  uma alteraçao que ja foi feita em seu projeto 
 
  2. Qual é a finalidade de uma branch?
 
-Permite trabalhar em alterações separadamente.
+é fazer  alterações sem ter que mexer no prejeto principal 
 
  3. Para que serve o .gitignore?
 
-Serve para impedir que determinados arquivos sejam enviados ao Git.
+serve  para impedir que alguns  arquivos sejam enviados pro  Git
 
  4. Qual é a diferença entre Git e GitHub?
 
-Git controla as versões do projeto. GitHub armazena e compartilha o projeto online.
+Git controla as versões do projeto, ja o  GitHub ele  guarda  os  projeto online feitos 
 
  5. O que aconteceu quando fizemos o merge?
 
-As alterações da branch foram integradas à branch principal.
+As alterações feitas elas se juntam a  branch principal
