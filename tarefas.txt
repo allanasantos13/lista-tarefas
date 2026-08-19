@@ -1,5 +1,5 @@
-Estudar Git
+[x] Estudar Git
 Fazer exercício de programação
-Estudar Python
+[x] Estudar Python
 Fazer atividade da escola
 Revisar conteúdo
